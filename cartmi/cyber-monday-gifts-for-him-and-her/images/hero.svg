@@ -1,0 +1,25 @@
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<rect width="640" height="360" rx="22" fill="#0b3d2a"/>
+<g fill="#fff" opacity=".7"><circle cx="40" cy="40" r="2"/><circle cx="600" cy="54" r="2.5"/><circle cx="320" cy="30" r="2"/><circle cx="120" cy="320" r="2"/><circle cx="560" cy="318" r="2"/></g>
+<rect x="34" y="60" width="250" height="240" rx="16" fill="#12503a" stroke="#3fbf7f" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="159" y="90" text-anchor="middle" font-size="14" font-weight="800" fill="#cfe8dc" letter-spacing="2">THE DEAL FEED</text>
+<g font-size="12" fill="#e3f1ea">
+<rect x="52" y="104" width="214" height="30" rx="8" fill="#176547"/><text x="64" y="124">air fryer nobody asked for</text>
+<rect x="52" y="142" width="214" height="30" rx="8" fill="#176547"/><text x="64" y="162">5th phone case</text>
+<rect x="52" y="180" width="214" height="30" rx="8" fill="#176547"/><text x="64" y="200">mystery gadget bundle</text>
+<rect x="52" y="218" width="214" height="30" rx="8" fill="#176547"/><text x="64" y="238">"for someone, probably"</text></g>
+<text x="159" y="280" text-anchor="middle" font-size="13" fill="#9fc9b5">not on anyone's list</text>
+<path d="M300 180 h40" stroke="#c9a227" stroke-width="6" stroke-linecap="round"/><path d="M332 168 l14 12 -14 12" fill="none" stroke="#c9a227" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="362" y="60" width="244" height="240" rx="16" fill="#fffdf9" stroke="#c9a227" stroke-width="4"/>
+<rect x="362" y="60" width="244" height="40" rx="16" fill="#c8102e"/><rect x="362" y="84" width="244" height="16" fill="#c8102e"/>
+<text x="484" y="86" text-anchor="middle" font-size="15" font-weight="900" fill="#fff" letter-spacing="1.5">ON THE LIST</text>
+<g font-size="14" fill="#0b3d2a" font-weight="700">
+<circle cx="386" cy="126" r="11" fill="#7c3aed"/><text x="386" y="131" text-anchor="middle" font-size="12" fill="#fff">H</text><text x="406" y="131">Her: cozy slippers</text>
+<path d="M578 120 l5 6 10 -12" stroke="#3fbf7f" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="386" cy="166" r="11" fill="#0ea5a5"/><text x="386" y="171" text-anchor="middle" font-size="12" fill="#fff">H</text><text x="406" y="171">Him: wool socks</text>
+<path d="M578 160 l5 6 10 -12" stroke="#3fbf7f" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="386" cy="206" r="11" fill="#c9a227"/><text x="386" y="211" text-anchor="middle" font-size="12" fill="#052e1f">B</text><text x="406" y="211">Both: a game night</text>
+<path d="M578 200 l5 6 10 -12" stroke="#3fbf7f" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<rect x="382" y="240" width="204" height="12" rx="6" fill="#ead9c4"/><rect x="382" y="240" width="150" height="12" rx="6" fill="#3fbf7f"/>
+<text x="484" y="278" text-anchor="middle" font-size="13" font-weight="800" fill="#12503a">under your cap</text>
+</svg>
