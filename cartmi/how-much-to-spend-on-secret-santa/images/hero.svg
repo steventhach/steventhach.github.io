@@ -1,0 +1,19 @@
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<rect width="640" height="360" rx="22" fill="#fff7ee"/>
+<g fill="#c9a227" opacity=".35"><circle cx="40" cy="44" r="5"/><circle cx="600" cy="40" r="4"/><circle cx="586" cy="320" r="6"/><circle cx="60" cy="316" r="4"/></g>
+<rect x="36" y="44" width="250" height="272" rx="18" fill="#0b3d2a"/>
+<text x="161" y="80" text-anchor="middle" font-size="14" font-weight="800" fill="#c9a227" letter-spacing="2">THE HAT</text>
+<path d="M96 210 q65 -150 130 0 z" fill="#c8102e"/><rect x="82" y="206" width="158" height="26" rx="13" fill="#fffdf9"/><circle cx="161" cy="104" r="12" fill="#fffdf9"/>
+<g font-size="12" font-weight="700" fill="#0b3d2a">
+<rect x="70" y="246" width="56" height="26" rx="5" fill="#fffdf9" transform="rotate(-8 98 259)"/><text x="98" y="263" text-anchor="middle" transform="rotate(-8 98 259)">Priya</text>
+<rect x="134" y="250" width="56" height="26" rx="5" fill="#fffdf9"/><text x="162" y="267" text-anchor="middle">Marcus</text>
+<rect x="198" y="246" width="56" height="26" rx="5" fill="#fffdf9" transform="rotate(7 226 259)"/><text x="226" y="263" text-anchor="middle" transform="rotate(7 226 259)">Dana</text></g>
+<text x="161" y="300" text-anchor="middle" font-size="12" fill="#cfe8dc">names: easy. the number: hmm</text>
+<rect x="312" y="44" width="292" height="272" rx="18" fill="#fffdf9" stroke="#c9a227" stroke-width="3"/>
+<text x="458" y="80" text-anchor="middle" font-size="14" font-weight="800" fill="#c8102e" letter-spacing="2">THE CAP</text>
+<rect x="352" y="98" width="212" height="74" rx="14" fill="#f2f8f5" stroke="#176547" stroke-width="3"/>
+<text x="378" y="148" font-size="30" font-weight="900" fill="#176547">$</text><text x="470" y="150" text-anchor="middle" font-size="40" font-weight="900" fill="#0b3d2a">30</text>
+<g font-size="12" fill="#5c564c"><text x="352" y="200">tightest month</text><text x="352" y="228">whole group agrees</text><text x="352" y="256">tax rule written down</text></g>
+<g stroke="#3fbf7f" stroke-width="4" fill="none" stroke-linecap="round"><path d="M540 192 l6 7 12 -13"/><path d="M540 220 l6 7 12 -13"/><path d="M540 248 l6 7 12 -13"/></g>
+<text x="458" y="292" text-anchor="middle" font-size="12" fill="#5c564c">example cap, not a rule</text>
+</svg>
