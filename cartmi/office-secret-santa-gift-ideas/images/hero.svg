@@ -1,0 +1,18 @@
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<rect width="640" height="360" rx="22" fill="#0b3d2a"/>
+<g fill="#c9a227"><circle cx="60" cy="30" r="4"/><circle cx="140" cy="22" r="3"/><circle cx="230" cy="32" r="4"/><circle cx="330" cy="20" r="3"/><circle cx="420" cy="30" r="4"/><circle cx="510" cy="22" r="3"/><circle cx="590" cy="32" r="4"/></g>
+<path d="M20 26 Q120 50 230 30 T440 28 T630 30" stroke="#3fbf7f" stroke-width="2" fill="none"/>
+<rect x="40" y="200" width="560" height="22" rx="6" fill="#8a5a2b"/><rect x="60" y="222" width="16" height="110" fill="#6e4520"/><rect x="564" y="222" width="16" height="110" fill="#6e4520"/>
+<rect x="74" y="88" width="150" height="104" rx="10" fill="#1f2a37"/><rect x="82" y="96" width="134" height="80" rx="5" fill="#e3f1ea"/>
+<rect x="92" y="108" width="80" height="8" rx="4" fill="#0b3d2a"/><rect x="92" y="124" width="112" height="6" rx="3" fill="#9fc9b5"/><rect x="92" y="138" width="96" height="6" rx="3" fill="#9fc9b5"/><rect x="92" y="152" width="60" height="12" rx="4" fill="#c8102e"/>
+<rect x="136" y="192" width="26" height="10" fill="#1f2a37"/>
+<rect x="248" y="120" width="120" height="80" rx="10" fill="#fffdf9" stroke="#c9a227" stroke-width="3"/>
+<text x="308" y="142" text-anchor="middle" font-size="11" font-weight="800" fill="#c8102e" letter-spacing="1">ABOUT ME</text>
+<g font-size="9.5" fill="#0b3d2a"><text x="260" y="160">coffee or tea? tea</text><text x="260" y="174">allergies: nuts</text><text x="260" y="188">loves: desk plants</text></g>
+<rect x="392" y="140" width="66" height="60" rx="6" fill="#c8102e"/><rect x="420" y="140" width="10" height="60" fill="#c9a227"/><rect x="392" y="162" width="66" height="10" fill="#c9a227"/>
+<path d="M425 140 q-18 -20 -26 -4 q8 8 26 4 q18 -20 26 -4 q-8 8 -26 4" fill="#c9a227"/>
+<rect x="478" y="164" width="40" height="36" rx="5" fill="#fff7ee"/><path d="M498 164 q-16 -36 0 -50 q16 14 0 50" fill="#3fbf7f"/><path d="M498 160 q-24 -18 -20 -34 q14 8 20 34" fill="#176547"/>
+<rect x="530" y="150" width="50" height="50" rx="8" fill="#fffdf9"/><text x="555" y="172" text-anchor="middle" font-size="10" font-weight="800" fill="#0b3d2a">CAP</text><text x="555" y="190" text-anchor="middle" font-size="14" font-weight="900" fill="#c8102e">$25</text>
+<text x="320" y="268" text-anchor="middle" font-size="20" font-weight="900" fill="#fff">office Secret Santa, sorted</text>
+<text x="320" y="294" text-anchor="middle" font-size="13" fill="#cfe8dc">questionnaire &#183; theme &#183; one fixed cap &#183; kind gifts</text>
+</svg>
