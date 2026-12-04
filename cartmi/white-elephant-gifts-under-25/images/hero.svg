@@ -1,0 +1,20 @@
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<rect width="640" height="360" rx="22" fill="#052e1f"/>
+<rect x="0" y="300" width="640" height="60" fill="#0b3d2a"/>
+<g fill="#c9a227"><circle cx="70" cy="28" r="4"/><circle cx="160" cy="22" r="3"/><circle cx="260" cy="30" r="4"/><circle cx="370" cy="20" r="3"/><circle cx="470" cy="28" r="4"/><circle cx="560" cy="18" r="3"/></g>
+<path d="M20 24 Q140 48 250 26 T480 28 T630 22" stroke="#3fbf7f" stroke-width="2" fill="none"/>
+<rect x="48" y="200" width="86" height="70" rx="6" fill="#c8102e"/><rect x="78" y="200" width="12" height="70" fill="#c9a227"/><path d="M91 200 q-16 -22 -24 -4 q8 8 24 4 q16 -22 24 -4 q-8 8 -24 4" fill="#c9a227"/>
+<rect x="128" y="184" width="94" height="86" rx="6" fill="#fff7ee"/><rect x="164" y="184" width="12" height="86" fill="#c8102e"/><path d="M175 184 q-18 -26 -26 -6 q10 10 26 6 q18 -24 24 -4 q-8 8 -24 4" fill="#c8102e"/>
+<rect x="210" y="210" width="80" height="60" rx="6" fill="#176547"/><rect x="240" y="210" width="10" height="60" fill="#c9a227"/>
+<rect x="54" y="148" width="70" height="54" rx="6" fill="#c9a227"/><rect x="82" y="148" width="10" height="54" fill="#0b3d2a"/>
+<g stroke="#c9a227" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M330 168 h70"/><path d="M386 154 l16 14 -16 14"/>
+<path d="M400 230 h-70"/><path d="M344 216 l-16 14 16 14"/>
+</g>
+<rect x="430" y="130" width="160" height="150" rx="16" fill="#fffdf9" stroke="#c9a227" stroke-width="4"/>
+<text x="510" y="162" text-anchor="middle" font-size="13" font-weight="800" fill="#c8102e" letter-spacing="1.5">THE CAP</text>
+<text x="510" y="214" text-anchor="middle" font-size="48" font-weight="900" fill="#0b3d2a">$25</text>
+<text x="510" y="246" text-anchor="middle" font-size="12" fill="#5c564c">exchange limit</text>
+<text x="510" y="264" text-anchor="middle" font-size="12" fill="#5c564c">check the current price</text>
+<text x="200" y="314" font-size="15" font-weight="800" fill="#cfe8dc">swap, steal, keep &#8212; skip the junk</text>
+</svg>
