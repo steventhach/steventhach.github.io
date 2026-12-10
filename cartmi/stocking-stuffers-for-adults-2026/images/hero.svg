@@ -1,0 +1,37 @@
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<rect width="640" height="360" rx="22" fill="#0b3d2a"/>
+<rect x="0" y="0" width="640" height="78" fill="#052e1f"/>
+<g stroke="#c9a227" stroke-width="3" fill="none"><path d="M0 70 H640"/></g>
+<g fill="#c9a227"><circle cx="80" cy="22" r="3.5"/><circle cx="200" cy="18" r="3"/><circle cx="320" cy="24" r="3.5"/><circle cx="440" cy="16" r="3"/><circle cx="560" cy="22" r="3.5"/></g>
+<text x="320" y="48" text-anchor="middle" font-size="15" font-weight="800" fill="#c9a227" letter-spacing="3">ADULT STOCKINGS, 2026</text>
+<!-- mantel -->
+<rect x="30" y="78" width="580" height="18" rx="3" fill="#6b3e24"/>
+<!-- four stockings -->
+<g>
+<path d="M70 96 h70 l8 150 h-50 l-6 -24 h-28 z" fill="#c8102e"/>
+<path d="M68 96 h74 v22 h-74 z" fill="#fff7ee"/>
+<rect x="84" y="130" width="36" height="10" rx="3" fill="#fff7ee"/>
+<rect x="88" y="148" width="28" height="22" rx="3" fill="#c9a227"/>
+</g>
+<g>
+<path d="M200 96 h70 l8 150 h-50 l-6 -24 h-28 z" fill="#176547"/>
+<path d="M198 96 h74 v22 h-74 z" fill="#fff7ee"/>
+<rect x="216" y="132" width="40" height="28" rx="3" fill="#fffdf9"/>
+<rect x="222" y="138" width="28" height="4" rx="2" fill="#0b3d2a"/>
+<rect x="222" y="146" width="20" height="4" rx="2" fill="#9fc9b5"/>
+</g>
+<g>
+<path d="M330 96 h70 l8 150 h-50 l-6 -24 h-28 z" fill="#c9a227"/>
+<path d="M328 96 h74 v22 h-74 z" fill="#c8102e"/>
+<ellipse cx="362" cy="160" rx="16" ry="10" fill="#fff7ee"/>
+<ellipse cx="362" cy="160" rx="10" ry="6" fill="#e3f1ea"/>
+</g>
+<g>
+<path d="M460 96 h70 l8 150 h-50 l-6 -24 h-28 z" fill="#fff7ee"/>
+<path d="M458 96 h74 v22 h-74 z" fill="#0b3d2a"/>
+<rect x="478" y="134" width="34" height="24" rx="4" fill="#c8102e"/>
+<text x="495" y="151" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">USB</text>
+</g>
+<text x="320" y="300" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">useful, small, not junk</text>
+<text x="320" y="328" text-anchor="middle" font-size="14" fill="#cfe8dc">one cap &#183; one stocking per adult &#183; things they'll actually use</text>
+</svg>
