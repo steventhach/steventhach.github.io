@@ -1,0 +1,19 @@
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<rect width="640" height="360" rx="22" fill="#0b3d2a"/>
+<g fill="#c9a227"><circle cx="50" cy="26" r="3.5"/><circle cx="160" cy="20" r="3"/><circle cx="280" cy="28" r="3.5"/><circle cx="400" cy="18" r="3"/><circle cx="520" cy="26" r="3.5"/><circle cx="600" cy="20" r="3"/></g>
+<text x="320" y="54" text-anchor="middle" font-size="15" font-weight="800" fill="#c9a227" letter-spacing="3">ONE SMALL TOTAL, WHOLE TEAM</text>
+<g>
+<g transform="translate(40,84)"><circle cx="30" cy="22" r="18" fill="#fff7ee"/><rect x="8" y="42" width="44" height="40" rx="14" fill="#c8102e"/><rect x="14" y="94" width="32" height="30" rx="4" fill="#c9a227"/><rect x="27" y="94" width="6" height="30" fill="#0b3d2a"/></g>
+<g transform="translate(120,84)"><circle cx="30" cy="22" r="18" fill="#fff7ee"/><rect x="8" y="42" width="44" height="40" rx="14" fill="#176547"/><rect x="14" y="94" width="32" height="30" rx="4" fill="#c9a227"/><rect x="27" y="94" width="6" height="30" fill="#0b3d2a"/></g>
+<g transform="translate(200,84)"><circle cx="30" cy="22" r="18" fill="#fff7ee"/><rect x="8" y="42" width="44" height="40" rx="14" fill="#c9a227"/><rect x="14" y="94" width="32" height="30" rx="4" fill="#c9a227"/><rect x="27" y="94" width="6" height="30" fill="#0b3d2a"/></g>
+<g transform="translate(280,84)"><circle cx="30" cy="22" r="18" fill="#fff7ee"/><rect x="8" y="42" width="44" height="40" rx="14" fill="#3fbf7f"/><rect x="10" y="96" width="40" height="28" rx="3" fill="#fffdf9"/><path d="M10 96 l20 14 20 -14" stroke="#c8102e" stroke-width="3" fill="none"/></g>
+<g transform="translate(360,84)"><circle cx="30" cy="22" r="18" fill="#fff7ee"/><rect x="8" y="42" width="44" height="40" rx="14" fill="#7c3aed"/><rect x="10" y="96" width="40" height="28" rx="3" fill="#fffdf9"/><path d="M10 96 l20 14 20 -14" stroke="#c8102e" stroke-width="3" fill="none"/></g>
+<g transform="translate(440,84)"><circle cx="30" cy="22" r="18" fill="#fff7ee"/><rect x="8" y="42" width="44" height="40" rx="14" fill="#0ea5a5"/><rect x="10" y="96" width="40" height="28" rx="3" fill="#fffdf9"/><path d="M10 96 l20 14 20 -14" stroke="#c8102e" stroke-width="3" fill="none"/></g>
+<g transform="translate(520,84)"><circle cx="30" cy="22" r="18" fill="#fff7ee"/><rect x="8" y="42" width="44" height="40" rx="14" fill="#dc2f45"/><rect x="10" y="96" width="40" height="28" rx="3" fill="#fffdf9"/><path d="M10 96 l20 14 20 -14" stroke="#c8102e" stroke-width="3" fill="none"/></g>
+</g>
+<text x="130" y="236" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">3 small gifts</text>
+<text x="440" y="236" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">4 cards with a real note</text>
+<rect x="40" y="258" width="560" height="22" rx="11" fill="#12503a"/><rect x="40" y="258" width="372" height="22" rx="11" fill="#c9a227"/><rect x="412" y="258" width="104" height="22" rx="11" fill="#3fbf7f"/><rect x="516" y="258" width="84" height="22" rx="11" fill="#c8102e"/>
+<g font-size="11" font-weight="800" fill="#052e1f"><text x="226" y="273" text-anchor="middle">gifts</text><text x="464" y="273" text-anchor="middle">cards</text></g><text x="558" y="273" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">treat</text>
+<text x="320" y="320" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">decide who gets what, then split the total</text>
+</svg>
