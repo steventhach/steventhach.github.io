@@ -1,0 +1,14 @@
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<rect width="640" height="360" rx="22" fill="#0b3d2a"/>
+<g fill="#c9a227"><circle cx="50" cy="26" r="3.5"/><circle cx="170" cy="20" r="3"/><circle cx="300" cy="28" r="3.5"/><circle cx="430" cy="18" r="3"/><circle cx="560" cy="26" r="3.5"/></g>
+<text x="320" y="56" text-anchor="middle" font-size="15" font-weight="800" fill="#c9a227" letter-spacing="3">SAME CAP FOR EVERY KID</text>
+<g transform="translate(0,20)">
+<g transform="translate(70,0)"><circle cx="40" cy="126" r="18" fill="#fff7ee"/><rect x="14" y="146" width="52" height="54" rx="16" fill="#c8102e"/></g>
+<g transform="translate(280,0)"><circle cx="40" cy="96" r="18" fill="#fff7ee"/><rect x="14" y="116" width="52" height="84" rx="16" fill="#3fbf7f"/></g>
+<g transform="translate(490,0)"><circle cx="40" cy="66" r="18" fill="#fff7ee"/><rect x="14" y="86" width="52" height="114" rx="16" fill="#7c3aed"/></g>
+</g>
+<rect x="60" y="238" width="520" height="2" fill="#176547"/>
+<g font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><text x="110" y="268">ages 2 to 4</text><text x="320" y="268">ages 5 to 8</text><text x="530" y="268">ages 9 to 12</text></g>
+<g><rect x="55" y="282" width="110" height="14" rx="7" fill="#c9a227"/><rect x="265" y="282" width="110" height="14" rx="7" fill="#c9a227"/><rect x="475" y="282" width="110" height="14" rx="7" fill="#c9a227"/></g>
+<text x="320" y="334" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">open-ended, used-up or used daily</text>
+</svg>
