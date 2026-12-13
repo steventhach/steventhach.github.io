@@ -1,0 +1,18 @@
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<rect width="640" height="360" rx="22" fill="#0b3d2a"/>
+<g fill="#c9a227"><circle cx="40" cy="26" r="3.5"/><circle cx="150" cy="20" r="3"/><circle cx="470" cy="24" r="3.5"/><circle cx="560" cy="18" r="3"/><circle cx="610" cy="40" r="3"/></g>
+<text x="320" y="48" text-anchor="middle" font-size="15" font-weight="800" fill="#c9a227" letter-spacing="3">PER-ITEM CAPS, NOT PRICES</text>
+<path d="M90 70 h110 l10 170 q4 62 -54 66 h-70 q-44 0 -44 -40 q0 -30 30 -38 h4 z" fill="#c8102e"/>
+<rect x="84" y="70" width="124" height="34" rx="8" fill="#fff7ee"/>
+<g font-size="13" font-weight="900" text-anchor="middle">
+<circle cx="130" cy="140" r="17" fill="#c9a227"/><text x="130" y="145" fill="#052e1f">$10</text>
+<circle cx="166" cy="178" r="15" fill="#3fbf7f"/><text x="166" y="183" fill="#052e1f">$7</text>
+<circle cx="126" cy="212" r="15" fill="#3fbf7f"/><text x="126" y="217" fill="#052e1f">$7</text>
+<circle cx="90" cy="252" r="12" fill="#fff7ee"/><text x="90" y="256" fill="#052e1f" font-size="11">$3</text>
+<circle cx="124" cy="270" r="12" fill="#fff7ee"/><text x="124" y="274" fill="#052e1f" font-size="11">$3</text>
+<circle cx="158" cy="262" r="12" fill="#fff7ee"/><text x="158" y="266" fill="#052e1f" font-size="11">$3</text></g>
+<g font-size="17" font-weight="800" fill="#fff"><text x="270" y="128">1 anchor</text><text x="270" y="198">2 everyday upgrades</text><text x="270" y="268">3 small fillers</text></g>
+<g font-size="13" fill="#cfe8dc"><text x="270" y="150">cap range: top of the stocking</text><text x="270" y="220">cap range: the useful middle</text><text x="270" y="290">cap range: the fun crumbs</text></g>
+<g stroke="#c9a227" stroke-width="2" stroke-dasharray="5 5"><path d="M255 110 V300"/></g>
+<text x="320" y="338" text-anchor="middle" font-size="19" font-weight="900" fill="#fff">fill every stocking under a per-item cap</text>
+</svg>
